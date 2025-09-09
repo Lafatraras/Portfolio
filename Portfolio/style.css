@@ -1,0 +1,322 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+  background: #222;
+  color: white;
+  padding: 15px 40px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav h1 {
+  font-size: 1.5rem;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+nav ul li {
+  margin-left: 20px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+section h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
+}
+
+/* ACCUEIL */
+#accueil {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#accueil .intro-text {
+  flex: 1;
+}
+#accueil .intro-img img {
+  border-radius: 15px;
+}
+
+/* COMPÉTENCES */
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.skill {
+  background: #eee;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* PROJETS */
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.card {
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* HOBBIES */
+#hobbies ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+#hobbies li {
+  background: #ddd;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+/* FORMULAIRE */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: 0 auto;
+  gap: 10px;
+}
+form input, form textarea {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+form button {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+form button:hover {
+  background: #444;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* FADE-IN */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+#accueil .intro-img img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%; /* rond */
+  object-fit: cover;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #021715;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+  font-weight: bold;
+}
+.btn:hover {
+  background: #020e0c;
+}
+/* Section Compétences */
+#skills {
+  padding: 80px 50px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+#skills h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.skills-box {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+  text-align: left;
+}
+
+.skills-box h3 {
+  margin-bottom: 20px;
+  color: #010707;
+}
+
+.skill {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.skill span {
+  min-width: 140px; /* largeur fixe pour les labels */
+  font-weight: 500;
+}
+
+.progress-bar {
+  flex: 1;
+  background: #e0e0e0;
+  border-radius: 50px;
+  overflow: hidden;
+  height: 8px;
+  position: relative;
+}
+
+.progress-bar div {
+  height: 8px;
+  background: #010a09;
+  border-radius: 50px;
+  width: 0;
+  transition: width 1.5s ease-in-out;
+}
+
+.percent {
+  min-width: 40px;
+  text-align: right;
+  font-weight: bold;
+  color: #111;
+}
+#contact {
+  padding: 80px 50px;
+  background: #f1f1f1;
+  text-align: center;
+}
+
+#contact h2 {
+  margin-bottom: 30px;
+  font-size: 2em;
+  color: #111;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form label {
+  text-align: left;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  width: 100%;
+}
+
+.contact-form button {
+  background: #010e0d;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #010b0b;
+}
+p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  text-align: justify; /* alignement propre */
+}
+/* --- Titres (h2) --- */
+h2 {
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  color: #222;
+  position: relative;
+  display: inline-block;
+}
+
+/* Ligne décorative sous le h2 */
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #ff6600; /* couleur accent */
+  margin-top: 8px;
+  border-radius: 2px;
+}
+/* Paragraphe de la section accueil */
+#accueil p {
+  font-size: 1.3rem;   /* un peu plus grand que la taille par défaut */
+  line-height: 1.6;    /* améliore la lisibilité */
+  margin-top: 10px;
+  color: #050000;      /* tu peux adapter selon ton background */
+  text-align: center;  /* si tu veux centrer le texte */
+}
+
